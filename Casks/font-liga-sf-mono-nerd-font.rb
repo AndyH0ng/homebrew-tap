@@ -1,11 +1,11 @@
 cask "font-liga-sf-mono-nerd-font" do
-  version "1.0.0"
-  sha256 "48b116e4d184798fe2308f7bafe93a00a15add5f787833297526168bac13e656"
+  version "1.0.1"
+  sha256 "42ac9028de8a07b49c40fbcf3dfcb94b97a9340d76f7d5eccaa0089fd6b942dd"
 
   # The fonts are built from Apple's SF Mono and SF Symbols and live in a private release,
   # so the download needs a GitHub token that can read AndyH0ng/liga-sf-mono:
   #   export HOMEBREW_GITHUB_API_TOKEN=$(gh auth token)
-  url "https://api.github.com/repos/AndyH0ng/liga-sf-mono/releases/assets/708465958",
+  url "https://api.github.com/repos/AndyH0ng/liga-sf-mono/releases/assets/725848345",
       header: [
         "Accept: application/octet-stream",
         "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
